@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi 👋 I'm Kartick Koley
 
-<!--
-**KartickKole/KartickKole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | BCA Graduate  
+💻 Angular Developer Intern  
+📱 React & React Native Developer  
+🌐 Node.js | Express | MongoDB | MySQL  
 
-Here are some ideas to get you started:
+### 🔧 Skills
+- Angular, React.js, React Native
+- JavaScript, TypeScript
+- Node.js, Express.js
+- MongoDB, MySQL
+- HTML, CSS, Bootstrap
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently
+- Working as an Angular Developer Intern
+- Building full-stack web & mobile applications
+
+### 📫 Connect
+- LinkedIn: https://linkedin.com/in/your-link
