@@ -18,4 +18,4 @@
 - Building full-stack web & mobile applications
 
 ### 📫 Connect
-- LinkedIn: https://linkedin.com/in/your-link
+- LinkedIn: [https://linkedin.com/in/your-link](https://www.linkedin.com/in/kartick-koley-403423253?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
