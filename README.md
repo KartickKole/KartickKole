@@ -97,6 +97,17 @@ Versatile **Software Developer** with a strong foundation in backend engineering
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :---: |
+| **Gameonix** | Live esports tournament platform with wallet, KYC/UPI withdrawal flows, and real-time match management. | `PHP` `Laravel` `MySQL` `Kotlin` `Firebase` | [Play Store](#) |
+| **QubeStat** | Android companion application focused on real-time stats and seamless REST API synchronization. | `Kotlin` `Android SDK` `REST API` `XML` | [Play Store](#) |
+| **GMX BGMI** | Tournament management Android app & backend with automated leaderboard and admin controls. | `Kotlin` `Node.js` `Express` `MySQL` | [Play Store](#) |
+| **LearnFlow LMS** | Mini Learning Management System featuring course CRUD, nested lessons, and role-based access control. | `PHP` `Laravel 13` `MySQL` `Blade` | [GitHub](#) |
+
+---
+
 ### 🎓 Education
 
 | Degree | Institution | Duration | Score |
