@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0066CC,100:00D9FF&height=210&section=header&text=Kartick%20Koley&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Backend%20%26%20Android%20Engineer&descAlignY=62&descSize=18" />
+  <img width="100%" src="./header.svg" alt="Kartick Koley Header" />
 </div>
 
 <div align="center">
@@ -123,10 +123,4 @@ Versatile **Software Developer** with a strong foundation in backend engineering
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=KartickKole&label=VISITORS&color=00D9FF&style=flat-square&labelColor=30363D" alt="Visitors" />
-</div>
-
----
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0066CC,100:00D9FF&height=110&section=footer" />
 </div>
