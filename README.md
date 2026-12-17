@@ -1,22 +1,132 @@
-## Hi 👋 I'm Kartick Koley
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0066CC,100:00D9FF&height=210&section=header&text=Kartick%20Koley&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Backend%20%26%20Android%20Engineer&descAlignY=62&descSize=18" />
+</div>
 
-🎓 Software Developer @ Gameonix | MCA Student
-💻 Backend & API Developer (PHP, Laravel, MySQL)
-📱 Mobile App Developer (Android, Java, Kotlin)
-🌐 Experienced in RESTful APIs, Real-time Data Sync, and Firebase
+<div align="center">
+  <a href="https://github.com/KartickKole">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=720&lines=Software+Developer+%40+Gameonix;Backend+%26+REST+API+Engineer+(PHP+%7C+Laravel+%7C+MySQL);Native+Android+Developer+(Kotlin+%7C+Java+%7C+Firebase);Building+Scalable+Esports+%26+Production+Apps" alt="Typing SVG" />
+  </a>
+</div>
 
-### 🔧 Tech Stack & Skills
-- **Backend & Web Technologies:** PHP, Laravel, MySQL, REST APIs, JSON
-- **Mobile Development:** Android SDK, Java, Kotlin, XML
-- **Real-time & BaaS:** Firebase (Auth, Realtime DB, FCM), Socket.IO, Redis
-- **Tools & Practices:** Git, GitHub, Postman, Debugging & Bug Fixing
+<br/>
 
-### 🚀 What I'm Up To
-- 💼 Currently working as a **Software Developer** at Gameonix, building robust backend architectures and Android applications for esports platforms.
-- 🛠️ Developing and managing live applications on the Google Play Store (Gameonix, QubeStat, GMX BGMI).
-- 🌱 Focusing on building scalable server-side logic, database management, and seamless client-server communications.
+<div align="center">
+  <a href="https://kartickkole.github.io/portfolio-my-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-0A192F?style=for-the-badge&logo=googlechrome&logoColor=00D9FF" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/kartick-koley-403423253">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:koleykartick620@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=KartickKole&label=PROFILE%20VIEWS&color=00d9ff&style=for-the-badge" alt="Profile Views" />
+</div>
 
-### 📫 Let's Connect
-- 💼 **LinkedIn:** [kartick-koley](https://www.linkedin.com/in/kartick-koley-403423253)
-- 🌐 **Portfolio:** [kartickkole.github.io](https://kartickkole.github.io/portfolio-my-portfolio/)
-- 📧 **Email:** [koleykartick620@gmail.com](mailto:koleykartick620@gmail.com)
+---
+
+### 👨‍💻 About Me
+
+Versatile **Software Developer** with a strong foundation in backend engineering, RESTful API architecture, database management, and native Android application development. Currently working at **Gameonix**, designing scalable server-side logic, real-time data pipelines, and seamless client-server experiences for live production platforms.
+
+* 🏢 **Current Role:** Backend & Mobile App Developer at **Gameonix** *(Jan 2026 – Present)*
+* 🎓 **Education:** MCA *(CGPA: 8.56)* & BCA *(CGPA: 8.85)* — **Brainware University**
+* 🚀 **Production Focus:** Play Store applications (**Gameonix**, **QubeStat**, **GMX BGMI**), high-reliability REST APIs & Firebase real-time systems
+* 📍 **Location:** West Bengal, India
+* 🗣️ **Languages:** English, Bangla, Hindi
+
+---
+
+### 🛠️ Tech Stack & Core Expertise
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">⚙️ Backend & Database</h4>
+      <div align="center">
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/REST_APIs-0A192F?style=for-the-badge&logo=openapiinitiative&logoColor=00D9FF" />
+        <img src="https://img.shields.io/badge/JSON-222222?style=for-the-badge&logo=json&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+        <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+      </div>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">📱 Mobile Development (Android)</h4>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+        <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
+        <img src="https://img.shields.io/badge/XML_UI-005FAD?style=for-the-badge&logo=xml&logoColor=white" />
+        <img src="https://img.shields.io/badge/Material_Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white" />
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🔥 Cloud & BaaS</h4>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Firebase_Auth-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/Realtime_DB-FFA000?style=for-the-badge&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/FCM_Push-F57C00?style=for-the-badge&logo=firebase&logoColor=white" />
+      </div>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">🧰 Tools & Engineering Practices</h4>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+      </div>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 💼 Professional Experience
+
+#### **Backend & Mobile App Developer** — `Gameonix` *(Jan 2026 – Present)*
+* **API & Backend Integration:** Designed and integrated RESTful APIs and JSON services powering user authentication, esports tournament management, and real-time application data.
+* **Core Android Engineering:** Built and maintained core application logic using Kotlin, Java, Android SDK, and third-party networking libraries with responsive XML & Material Design layouts.
+* **Real-Time & BaaS:** Implemented Firebase Authentication, Realtime Database, and Firebase Cloud Messaging (FCM) for instant push notifications and reliable state synchronization.
+* **Optimization & Reliability:** Collaborated across teams to optimize network calls, resolve critical production bugs, and ensure seamless client-server data flow.
+
+---
+
+### 🎓 Education
+
+| Degree | Institution | Duration | Score |
+| :--- | :--- | :---: | :---: |
+| **Master of Computer Applications (MCA)** | Brainware University | 2024 – 2026 | **8.56 CGPA** |
+| **Bachelor of Computer Applications (BCA)** | Brainware University | 2021 – 2024 | **8.85 CGPA** |
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=KartickKole&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=E6EDF3" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KartickKole&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6EDF3" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=KartickKole&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KartickKole&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</div>
+
+---
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0066CC,100:00D9FF&height=110&section=footer" />
+</div>
