@@ -122,7 +122,7 @@ Versatile **Software Developer** with a strong foundation in backend engineering
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KartickKole&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <img src="https://komarev.com/ghpvc/?username=KartickKole&label=VISITORS&color=00D9FF&style=flat-square&labelColor=30363D" alt="Visitors" />
 </div>
 
 ---
